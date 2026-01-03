@@ -46,3 +46,17 @@ const renderer = new THREE.WebGLRenderer({ canvas })
 renderer.setSize(sizes.width, sizes.height);
 renderer.render(scene, camera);
 
+
+
+// Resize
+
+window.addEventListener('resize', () => {
+  // update sizes
+
+  console.log(window.innerHeight, "ssss")
+
+  sizes.width = window.innerWidth;
+  sizes.height = window.innerHeight;
+
+  camera.aspect = sizes.width / sizes.height;
+});
